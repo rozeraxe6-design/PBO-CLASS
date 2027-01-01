@@ -1,0 +1,1 @@
+"""Implementasi penyimpanan data riwayat."""
